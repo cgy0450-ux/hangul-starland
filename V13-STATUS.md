@@ -356,3 +356,9 @@ Continuing branch `v13/02-offline-query-navigation`; previous graphical checkpoi
 - 아이야 외형 참고용 공식 자료 조회는 proxy CONNECT403으로 불가. 복장/얼굴을 확인하지 못해 새 이미지 요청은 아직 하지 않았다. 이번 아이야도 도구가 거절했다고 보고하지 않음. 정확한 참고 이미지 필요, 낭독판 표시 유지. 옛 스파이더맨 요청을 이름만 바꿔 재전송하지 않음.
 - 로컬 Chrome native 검사는 Resource temporarily unavailable/BrowserThread:IO 실패로 미실행, PASS 아님. static smoke/파일 decode 검사 완료. 기존 story browser case를 실제 stories.html iframe의 두 viewport/10장/제목/내용/이해 활동/음원 metadata 통합 검사로 강화. 개발 브랜치 72-case CI 통과 후 main 반영 예정. docs/v13/aiya-rescue 참조.
 - 최종 확인: 동일 코드 `779e0568b286b4334ab8d687560a7a4270eb61ed`의 개발 브랜치 QA #377 (44341915444)에서 72개 실제 브라우저 검사(새 story iframe의 두 viewport/전10장·native metadata 포함) 통과 후 main 반영. 운영 QA #378 (44342762481) 및 Pages #408 (44342762640) SUCCESS, 실행 제목/원격 main SHA 일치. branch-ci.json/deployment.json 참조. 새 외형은 공식자료가 아닌 공개 퀴즈의 참고 그림을 추가로 찾았지만 사용자 확인 대기, 실제 삽화는 아직 미제작.
+
+## 2026-11-30 — 동화책 새로고침
+- 공개 동화책에서 브라우저 새로고침마다 기존 순환의 다음 세 편을 표시한다. 직전 목록과 겹치지 않으며 캐릭터 동화 한 편과 일반 동화 두 편이 포함된다. 같은 책장으로 돌아갈 때는 선택을 유지한다.
+- 최초 진입은 KST 일일 선택을 사용한다. 새로고침에 필요한 순환 위치는 현재 방문 기록에만 저장한다. 홈 과목과 전용 책장은 기존 일일 순환을 사용한다.
+- 휴대전화 390×844 및 가로 태블릿 1280×800 Chrome에서 브라우저 새로고침, 책 열기와 돌아가기, 표지 로딩을 검사했다. 재현 스크립트는 `qa/v13/story_refresh.py`, 화면 캡처는 `docs/v13/story-refresh`에 있다.
+- 두 화면 크기에서 각각 온라인 24회 및 실제 서비스 워커 오프라인 3회 새로고침 통과. 매번 직전 목록과 중복 0편, 캐릭터 동화 포함, 27편 전체 순환 및 표지 디코딩을 확인했다. 정적 smoke 통과.

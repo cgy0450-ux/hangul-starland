@@ -1,5 +1,5 @@
 /* 쪼이랜드 오프라인 지원: 상대 경로만 캐시하며 외부 통신을 하지 않습니다. */
-const CACHE = 'hangul-starland-v14-13-screen-space-20261119';
+const CACHE = 'hangul-starland-story-refresh-20261130-dev';
 const CORE = [
  './screen-space.css?v=14.13', './journey-app-v10.js?v=14.13',
   './assets/v13/story.aiya-rescue.00.webp',
@@ -18,7 +18,7 @@ CORE.push('./stories-friends.js?v=14.5','./assets/story-friends/pororo-01.webp',
 CORE.push('./subject-opening.js?v=14.6','./subject-opening.css?v=14.6');
 CORE.push('./letter-completion-clips.js?v=14.6','./assets/audio-letters/4e6b6be50fb157c1959e.mp3','./assets/audio-letters/ffcedfda7558e5dc31fe.mp3','./assets/audio-letters/fc48bc81cceacc6d7c33.mp3','./assets/audio-letters/a2ed2af4650eb11ce3b7.mp3','./assets/audio-letters/ab367eb9a60ab986cced.mp3','./assets/audio-letters/a6e5ce50ffc80329959a.mp3','./assets/audio-letters/70d46f8c1cc5dc7aa4df.mp3','./assets/audio-letters/cc7666d5739c873ca9ef.mp3','./assets/audio-letters/dcd19f5b5caac9771378.mp3','./assets/audio-letters/2ce295bd7785c9ad61fa.mp3','./assets/audio-letters/0747eccf912e966bfe3f.mp3','./assets/audio-letters/965ed52e24349ba0703d.mp3','./assets/audio-letters/37c8489e513160a7f672.mp3','./assets/audio-letters/b2517c7c296836fc7123.mp3','./assets/audio-letters/32e608b594bece7ab3a3.mp3','./assets/audio-letters/ad025a70ef84aab2cc78.mp3','./assets/audio-letters/11cf51a3ca8b5108ea09.mp3','./assets/audio-letters/164f51aa4871af06c5c3.mp3','./assets/audio-letters/7bc84d35546dc43c21fb.mp3','./assets/audio-letters/ca8a8225e4286f710068.mp3','./assets/audio-letters/9a156a11ed02d98f483a.mp3','./assets/audio-letters/a3ec07cdd87ae1fabd09.mp3','./assets/audio-letters/76102fe82462d111be2a.mp3','./assets/audio-letters/ca7de345a0a56a5e7b9d.mp3','./assets/audio-letters/7b018261018931464c4e.mp3','./assets/audio-letters/076aa1062f02395d9e61.mp3','./assets/audio-letters/a367ab3717bfa4f8a3ea.mp3');
 CORE.push('./family-stories.js?v=14.6');
-CORE.push('./daily-selection.js?v=14.6','./home-daily.js?v=14.6','./home-daily.css?v=14.6','./letter-completion-voice.js?v=14.6','./app-update.js?v=14.6');
+CORE.push('./app-update.js?v=story-refresh','./daily-selection.js?v=14.6','./home-daily.js?v=14.6','./home-daily.css?v=14.6','./letter-completion-voice.js?v=14.6','./app-update.js?v=14.6');
 CORE.push('./whole-word-writing.css?v=14.6.1');
 CORE.push('./subject-opening.js?v=14.7','./subject-opening.css?v=14.7');
 CORE.push('./subject-opening.js?v=14.8','./subject-opening.css?v=14.8.1');
