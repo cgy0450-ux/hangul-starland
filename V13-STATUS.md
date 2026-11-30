@@ -362,3 +362,5 @@ Continuing branch `v13/02-offline-query-navigation`; previous graphical checkpoi
 - 최초 진입은 KST 일일 선택을 사용한다. 새로고침에 필요한 순환 위치는 현재 방문 기록에만 저장한다. 홈 과목과 전용 책장은 기존 일일 순환을 사용한다.
 - 휴대전화 390×844 및 가로 태블릿 1280×800 Chrome에서 브라우저 새로고침, 책 열기와 돌아가기, 표지 로딩을 검사했다. 재현 스크립트는 `qa/v13/story_refresh.py`, 화면 캡처는 `docs/v13/story-refresh`에 있다.
 - 두 화면 크기에서 각각 온라인 24회 및 실제 서비스 워커 오프라인 3회 새로고침 통과. 매번 직전 목록과 중복 0편, 캐릭터 동화 포함, 27편 전체 순환 및 표지 디코딩을 확인했다. 정적 smoke 통과.
+- 개발 브랜치 코드 `8036c76`의 [QA #384](https://github.com/cgy0450-ux/hangul-starland/actions/runs/46448189722)와 운영 [PR #3](https://github.com/cgy0450-ux/hangul-starland/pull/3)의 QA가 통과했다. 화면 여백과 아이야 삽화 작업은 기존 개발 브랜치에 보존했다.
+- 운영 `51acd027236320dc9527435cf200bb22fa225b76`에서 [QA #386](https://github.com/cgy0450-ux/hangul-starland/actions/runs/46448592695)의 실제 Chrome 72개 검사와 [Pages #411](https://github.com/cgy0450-ux/hangul-starland/actions/runs/46448591871)의 게시가 성공했다. 두 로그의 커밋 SHA와 로컬에서 검사한 운영 후보의 파일 일치를 확인했다. Cloud 네트워크가 공개 Pages 주소 접속을 제한해 운영 화면의 직접 새로고침은 확인하지 못했다.
